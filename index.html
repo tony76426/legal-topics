@@ -1,0 +1,774 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>土地徵收新訴訟策略｜簡潔版視覺整理</title>
+  <style>
+    :root {
+      --bg: #f3f4f6;
+      --card-bg: #ffffff;
+      --primary: #1f2937;
+      --accent: #d4af37;
+      --accent-soft: #fef3c7;
+      --text-main: #111827;
+      --text-sub: #4b5563;
+      --border-soft: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      background: var(--bg);
+      color: var(--text-main);
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: #f9fafb;
+      padding: 28px 16px 32px;
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(156, 163, 175, 0.6);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .tag-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fef9c3 0, #facc15 45%, #fb923c 100%);
+      box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.3);
+    }
+
+    h1 {
+      font-size: clamp(26px, 4vw, 32px);
+      margin: 6px 0 10px;
+      letter-spacing: 0.02em;
+    }
+
+    h1 span.highlight {
+      color: #fde68a;
+    }
+
+    .header-sub {
+      margin: 0;
+      font-size: 15px;
+      color: #e5e7eb;
+      max-width: 680px;
+    }
+
+    .hero-image-wrapper {
+      margin-top: 22px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(249, 250, 251, 0.2);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.65);
+    }
+
+    .hero-image {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-caption {
+      background: rgba(15, 23, 42, 0.94);
+      padding: 10px 14px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hero-caption-main {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .hero-caption-main strong {
+      font-size: 15px;
+    }
+
+    .hero-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 250, 251, 0.45);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    main {
+      flex: 1;
+      padding: 24px 16px 32px;
+    }
+
+    .content {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    section {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary);
+    }
+
+    .section-bar {
+      width: 4px;
+      height: 22px;
+      border-radius: 999px;
+      background: linear-gradient(to bottom, var(--accent), #f97316);
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-sub);
+      margin: 0 0 12px;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    ul {
+      margin: 0 0 10px 1.2em;
+      padding-left: 0;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f3f4ff;
+      color: #1d4ed8;
+      border: 1px solid #e5e7eb;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-emoji {
+      font-size: 14px;
+    }
+
+    .law-box {
+      background: #f9fafb;
+      border-radius: 14px;
+      padding: 10px 12px;
+      border: 1px solid #e5e7eb;
+      font-size: 14px;
+      margin: 8px 0 10px;
+    }
+
+    .law-box strong {
+      color: #111827;
+    }
+
+    .law-text {
+      font-size: 13px;
+      color: #4b5563;
+      margin-top: 4px;
+    }
+
+    .path-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .path-item {
+      border-radius: 14px;
+      padding: 12px 12px 10px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+    }
+
+    .path-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .path-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: #111827;
+      color: #facc15;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .path-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .path-tag {
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: #e5e7eb;
+      color: #111827;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+      font-weight: 600;
+    }
+
+    .step-body {
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 720px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .evidence-card {
+      border-radius: 14px;
+      padding: 10px 10px 8px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      font-size: 14px;
+    }
+
+    .evidence-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .evidence-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: #eff6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    @media (min-width: 720px) {
+      .gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .gallery-card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      background: #000;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 8px 10px;
+      font-size: 13px;
+      color: #f9fafb;
+      background: rgba(17, 24, 39, 0.95);
+    }
+
+    .summary-box {
+      border-radius: 16px;
+      padding: 14px 14px 10px;
+      background: linear-gradient(135deg, #111827, #020617);
+      color: #e5e7eb;
+      border: 1px solid rgba(243, 244, 246, 0.4);
+    }
+
+    .summary-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .summary-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(249, 250, 251, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .summary-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .summary-tag {
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px 16px 18px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="header-inner">
+        <div class="tagline">
+          <span class="tag-dot"></span>
+          <span>土地徵收後續救濟 · 新訴訟標的策略</span>
+        </div>
+        <h1>
+          核心策略：<span class="highlight">提起「新的訴訟」</span>，主張
+          <span class="highlight">「新的訴訟標的」</span>
+        </h1>
+        <p class="header-sub">
+          避開原訴訟已審理並確定的爭點（撤銷徵收、程序瑕疵等），改以不同的法律依據、不同行政處分或請求內容，
+          重新檢驗「高架橋下停車使用」是否已偏離原核定道路工程目的。
+        </p>
+
+        <!-- HERO 線上圖庫圖片 -->
+        <div class="hero-image-wrapper">
+          <img
+            class="hero-image"
+            src="https://images.pexels.com/photos/799443/pexels-photo-799443.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="城市高架橋與道路夜景，象徵土地徵收之道路工程目的"
+          />
+          <div class="hero-caption">
+            <div class="hero-caption-main">
+              <strong>道路徵收 · 高架橋 · 夜間車流</strong>
+              <span>原核定用途：作為公共交通與道路系統的一部分。</span>
+            </div>
+            <div class="hero-pill">對照：高架橋下長期停車使用</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="content">
+        <!-- 核心策略說明 -->
+        <section>
+          <div class="section-title">
+            <span class="section-bar"></span>
+            <span>一、核心策略方向</span>
+          </div>
+          <p>
+            核心思考是：<strong>不再重複前訴訟中「撤銷徵收處分」、「程序違法」等已被裁判處理過的爭點</strong>，
+            而是改以「土地後續實際使用已脫離原定興辦事業」為主軸，提出新的訴訟標的與請求。
+          </p>
+          <p>
+            因此前訴中涉及之「107年4月27日函」、「土徵條例第49條第1項第1款」等，
+            在新訴訟中應僅作為背景敘述，而非本訴法律請求的核心基礎。
+          </p>
+          <div class="pill-row">
+            <div class="pill">
+              <span class="pill-emoji">🎯</span>
+              <span>避免落入既判力範圍</span>
+            </div>
+            <div class="pill">
+              <span class="pill-emoji">🛣️</span>
+              <span>聚焦：高架橋下停車 vs 道路工程</span>
+            </div>
+            <div class="pill">
+              <span class="pill-emoji">⚖️</span>
+              <span>運用土徵條例 §49Ⅱ、§9Ⅰ 等新請求</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 三條可能路徑 -->
+        <section>
+          <div class="section-title">
+            <span class="section-bar"></span>
+            <span>二、可能的新訴訟理由與途徑</span>
+          </div>
+          <p class="section-sub">
+            以下整理三條主要路徑：廢止徵收、照價收回與一般給付／國家賠償，
+            皆以「實際使用變更」為共同事實基礎，但法律效果與程序鏈各自不同。
+          </p>
+
+          <div class="path-list">
+            <!-- 途徑一 -->
+            <div class="path-item">
+              <div class="path-header">
+                <div class="path-icon">🧭</div>
+                <div>
+                  <div class="path-title">途徑一：請求「廢止徵收」——相對最有希望的方向</div>
+                  <div class="path-tag">土地徵收條例第49條第2項 · 以「情事變更／開發方式改變」為核心</div>
+                </div>
+              </div>
+              <div class="law-box">
+                <strong>法律依據：</strong>《土地徵收條例》第49條第2項
+                <div class="law-text">
+                  「已公告徵收之土地，有下列情形之一者，應辦理廢止徵收：
+                  一、因工程設計變更，致原徵收之土地不在工程用地範圍內。
+                  二、依徵收計畫開始使用前，興辦之事業改變、興辦事業計畫經註銷、開發方式改變或取得方式改變。
+                  三、已依徵收計畫開始使用，尚未依徵收計畫完成使用之土地，因情事變更，致原徵收土地之全部或一部已無使用之必要。」
+                </div>
+              </div>
+              <p>
+                <strong>主張重點：</strong>徵收計畫原為「道路工程」，但實務運作上，高架橋下相當面積長期作為「環保車輛停放」。
+                可從兩個角度切入：
+              </p>
+              <ul>
+                <li>
+                  <strong>第2款「開發方式改變」：</strong>主要用途已從「道路通行」轉變為「特定機關停車場」，
+                  興辦事業目的與開發方式實質改變。
+                </li>
+                <li>
+                  <strong>第3款「情事變更，已無使用必要」：</strong>道路雖已通車，但高架橋下停車區域對道路本體之必要性不高，
+                  可視為已無原定徵收必要之部分。
+                </li>
+              </ul>
+              <p>
+                <strong>為何是新訴訟標的：</strong>原訴訟中，原告曾「確認捨棄」廢止徵收主張，
+                因此如今另以「廢止徵收」為請求內容提起課予義務訴訟，係未經前訴裁判處理之新請求。
+              </p>
+            </div>
+
+            <!-- 途徑二 -->
+            <div class="path-item">
+              <div class="path-header">
+                <div class="path-icon">💰</div>
+                <div>
+                  <div class="path-title">途徑二：請求「照價收回土地」</div>
+                  <div class="path-tag">同樣以實際使用偏離原定興辦事業為基礎，但結果為價金收回</div>
+                </div>
+              </div>
+              <div class="law-box">
+                <strong>法律依據：</strong>《土地徵收條例》第9條第1項
+                <div class="law-text">
+                  「被徵收之土地，有下列情形之一者，原土地所有權人得於徵收公告之日起二十年內，
+                  向該管直轄市或縣（市）主管機關申請照原徵收補償價額收回其土地：
+                  一、徵收補償費發給完竣屆滿三年，未依徵收計畫開始使用者。
+                  二、未依核准徵收原定興辦事業使用者。
+                  三、依原徵收計畫開始使用後未滿五年，不繼續依原徵收計畫使用者。」
+                </div>
+              </div>
+              <p>
+                <strong>主張重點：</strong>以第2款「未依核准徵收原定興辦事業使用」為主。
+                與廢止徵收相同，事實基礎是「實際用作環保車輛停放，並非道路」，
+                但法律效果是「照原補償價額買回」，對機關而言政治與財政壓力可能較小。
+              </p>
+              <p>
+                <strong>程序注意：</strong>此請求須自「向新北市政府申請」開始，遭駁回後再走訴願與行政訴訟。
+                原判決中曾提及相關申請及內政部函覆情節，實務上需再次確認是否存在新的事實或期間，
+                方能評估是否有重新啟動救濟的空間。
+              </p>
+            </div>
+
+            <!-- 途徑三 -->
+            <div class="path-item">
+              <div class="path-header">
+                <div class="path-icon">⚖️</div>
+                <div>
+                  <div class="path-title">途徑三：一般給付訴訟或國家賠償訴訟</div>
+                  <div class="path-tag">偏向金錢賠償或履行行政承諾，法律門檻較高</div>
+                </div>
+              </div>
+              <div class="law-box">
+                <strong>法律依據：</strong>行政訴訟法第8條（一般給付訴訟）、國家賠償法
+              </div>
+              <p>
+                <strong>可能主張：</strong>
+              </p>
+              <ul>
+                <li>
+                  <strong>行政承諾路線：</strong>新北市工務局曾於99年發函表示「確認土地無使用需求後，辦理後續撤銷徵收作業」，
+                  可視為具有一定拘束力之行政承諾。機關未依此處理，可主張違反誠實信用與保護信賴原則，請求履行或賠償信賴損失。
+                </li>
+                <li>
+                  <strong>徵收違法侵害財產權路線：</strong>若得證明停車用途已嚴重偏離興辦事業目的，且屬重大明顯瑕疵，
+                  可嘗試主張該部分徵收處分無效或違法，進而請求返還或賠償，但實務上舉證與法理門檻極高。
+                </li>
+              </ul>
+              <p>
+                整體而言，此路徑之訴訟標的是「給付金錢」或「履行義務」，
+                與原本請求「作成撤銷徵收處分」不同，但仍須衡量前訴理由敘述可能引起的間接既判力風險。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 證據與程序 -->
+        <section>
+          <div class="section-title">
+            <span class="section-bar"></span>
+            <span>三、證據佈局與程序步驟</span>
+          </div>
+          <p class="section-sub">
+            不論走哪一條路徑，證據都必須回到同一個重點：
+            <strong>高架橋下空間是否已長期、實質用作停車場，而非道路本體所必須？</strong>
+          </p>
+
+          <div class="grid-2">
+            <div class="evidence-card">
+              <div class="evidence-title">
+                <div class="evidence-icon">📄</div>
+                <span>官方文件與行政契約</span>
+              </div>
+              <p>
+                向環保局、新店區公所等申請資訊公開，取得「借用高架橋下停放環保車輛」之公文、協議、管理辦法，
+                證明該使用並非偶發，而是由機關規劃管理的<strong>長期固定用途</strong>。
+              </p>
+            </div>
+
+            <div class="evidence-card">
+              <div class="evidence-title">
+                <div class="evidence-icon">📷</div>
+                <span>現場照片、影片與紀錄表</span>
+              </div>
+              <p>
+                持續於不同時段拍攝停放車輛、出入口、柵欄、管理室等，
+                搭配日期時間紀錄，彙整成「停車使用紀錄表」，
+                讓法院一眼看出：此處已呈現完整停車場樣態。
+              </p>
+            </div>
+
+            <div class="evidence-card">
+              <div class="evidence-title">
+                <div class="evidence-icon">📐</div>
+                <span>面積與空間配置測量</span>
+              </div>
+              <p>
+                結合地籍圖、空照圖與實測，標示停車區塊之面積與位置，
+                對比整體道路用地，主張該部分已可獨立識別，
+                並非道路附屬設施必要範圍。
+              </p>
+            </div>
+
+            <div class="evidence-card">
+              <div class="evidence-title">
+                <div class="evidence-icon">📊</div>
+                <span>徵收計畫書與工程設計圖對照</span>
+              </div>
+              <p>
+                調閱原徵收計畫書與工程設計圖，與現況疊合比較，
+                若停車用途並不在原審查通過的附屬設施範圍內，
+                更能強化「開發方式改變」、「興辦事業目的偏離」之主張。
+              </p>
+            </div>
+          </div>
+
+          <div class="path-item" style="margin-top:14px;">
+            <div class="path-header">
+              <div class="path-icon">📝</div>
+              <div>
+                <div class="path-title">程序步驟（示意順序）</div>
+                <div class="path-tag">依選擇路徑不同，實際細節需再由律師調整</div>
+              </div>
+            </div>
+            <div class="step-list">
+              <div class="step-item">
+                <div class="step-num">1</div>
+                <div class="step-body">
+                  先完整蒐集上述證據，整理成「使用現況報告」及「圖像化附件」，
+                  讓機關與法院能直觀看到現況與原計畫的差異。
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-num">2</div>
+                <div class="step-body">
+                  依選擇路徑，先向需用土地人或新北市政府提出書面申請（廢止徵收或照價收回），
+                  並明載係基於「情事變更／未依原定興辦事業使用」提出。
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-num">3</div>
+                <div class="step-body">
+                  申請遭駁回後，依序提起訴願與行政訴訟（課予義務訴訟或給付訴訟），
+                  並在起訴狀中清楚界定與前訴之區隔。
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 線上圖庫圖片群組 -->
+        <section>
+          <div class="section-title">
+            <span class="section-bar"></span>
+            <span>四、線上圖庫視覺示意</span>
+          </div>
+          <p class="section-sub">
+            以下三張示意圖片，可作為簡報或說明書中的視覺輔助素材，讓非法律背景的讀者，也能快速理解本案情境。
+          </p>
+          <div class="gallery">
+            <div class="gallery-card">
+              <img
+                class="gallery-img"
+                src="https://images.pexels.com/photos/3739653/pexels-photo-3739653.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="高架橋下停車場與車輛示意圖"
+              />
+              <div class="gallery-caption">
+                高架橋下停車場示意——凸顯土地已長期作為停車用途，而非純粹道路用地。
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img
+                class="gallery-img"
+                src="https://images.pexels.com/photos/4386373/pexels-photo-4386373.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="法律文件與章戳示意圖，象徵判決與行政決定"
+              />
+              <div class="gallery-caption">
+                法律文件與公文章戳——象徵徵收處分、內政部函示與行政承諾等文件證據。
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 總結 -->
+        <section>
+          <div class="section-title">
+            <span class="section-bar"></span>
+            <span>五、總結建議：回到「最務實」的主軸</span>
+          </div>
+          <div class="summary-box">
+            <div class="summary-title">
+              <div class="summary-icon">🌉</div>
+              <span>優先考量：「廢止徵收（土徵條例第49條第2項）」</span>
+            </div>
+            <p>
+              就本案而言，最務實且與事實連結最強的做法，仍是以
+              <strong>土地徵收條例第49條第2項</strong> 為核心，
+              主張高架橋下長期停車用途已構成「開發方式改變」或「情事變更致已無使用必要」，
+              請求主管機關辦理全部或部分廢止徵收。
+            </p>
+            <p>
+              論述重點應自「徵收程序是否違法」轉向「徵收後實際使用是否偏離原定興辦事業」，
+              並以具體圖像、文件與數據說明停車場使用之獨立性與持續性，
+              從而凸顯繼續維持徵收狀態，已難以合理正當化。
+            </p>
+            <div class="summary-tags">
+              <div class="summary-tag">新訴訟標的 · 避免既判力</div>
+              <div class="summary-tag">實質使用變更 · 情事變更</div>
+              <div class="summary-tag">圖像化證據 · 數據化面積比</div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      本頁為說明用 HTML 單一檔案，可直接在瀏覽器開啟檢視。圖片來源為 Pexels 線上免費圖庫，需保持網路連線方可正常顯示。
+    </footer>
+  </div>
+</body>
+</html>
